@@ -4,6 +4,9 @@
 
 ## 최신 글
 
+- **[NanoVNA 구매](blog/2026-11-12-NanoVNA구매.md)** - 2026-11-12
+  저가형 VNA로 안테나 10종의 SWR·반사 손실을 측정
+
 - **[Cubli NEW 디자인](blog/2026-10-27-cubli-new-design.md)** - 2026-10-27
   Cubli 프로젝트의 새 디자인 작업
 

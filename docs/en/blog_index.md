@@ -4,6 +4,9 @@ Sharing technical articles, project progress updates, and making tips.
 
 ## Latest Posts
 
+- **[Buying a NanoVNA](blog/2026-11-12-NanoVNA구매.md)** - 2026-11-12
+  Measuring SWR and return loss of 10 antennas with a low-cost VNA
+
 - **[Cubli NEW Design](blog/2026-10-27-cubli-new-design.md)** - 2026-10-27
   New design work for the Cubli project
 
